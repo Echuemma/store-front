@@ -1,0 +1,185 @@
+// src/lib/dummy-data/reviews.ts
+
+export interface Review {
+  id: string;
+  reviewer: string;
+  initials: string;
+  rating: number;
+  date: string;
+  headline: string;
+  body: string;
+  helpful: { yes: number; no: number };
+  verified: boolean;
+  hasPhoto: boolean;
+  productPurchased: string;
+}
+
+export const dummyReviews: Review[] = [
+  {
+    id: "r1",
+    reviewer: "Chidinma Okafor",
+    initials: "CO",
+    rating: 5,
+    date: "Jan 28, 2025",
+    headline: "Absolutely flawless! Best wig I've ever worn.",
+    body: "I was skeptical at first but this HD lace wig exceeded every expectation. The lace blended perfectly into my skin tone and people genuinely couldn't tell it was a wig. The hair is so soft and tangle-free even after multiple washes. Will definitely be repurchasing!",
+    helpful: { yes: 24, no: 1 },
+    verified: true,
+    hasPhoto: true,
+    productPurchased: "HD Lace Frontal Wig – 20\"",
+  },
+  {
+    id: "r2",
+    reviewer: "Toluwani Fashola",
+    initials: "TF",
+    rating: 5,
+    date: "Feb 2, 2025",
+    headline: "Press-ons that actually lasted 3 weeks!",
+    body: "I've tried so many press-on nail brands and none of them compare. These stayed on for three full weeks without a single lift. The design was exactly as pictured — gorgeous dusty rose ombre. My friends kept asking where I got my nails done!",
+    helpful: { yes: 18, no: 0 },
+    verified: true,
+    hasPhoto: true,
+    productPurchased: "Luxe Press-On Nail Set – Rose Ombre",
+  },
+  {
+    id: "r3",
+    reviewer: "Adaeze Nwosu",
+    initials: "AN",
+    rating: 5,
+    date: "Jan 15, 2025",
+    headline: "The silk bonnet is life-changing for my hair.",
+    body: "I've been using this silk bonnet every night for two months and the difference in my hair moisture retention is unreal. No more dry ends in the morning. The quality of the silk is evident — it's thick, smooth, and the elastic is gentle on my edges. Highly recommend!",
+    helpful: { yes: 31, no: 2 },
+    verified: true,
+    hasPhoto: false,
+    productPurchased: "Pure Mulberry Silk Bonnet – Blush",
+  },
+  {
+    id: "r4",
+    reviewer: "Ngozi Eze",
+    initials: "NE",
+    rating: 4,
+    date: "Feb 8, 2025",
+    headline: "Great quality bundles, fast delivery!",
+    body: "Ordered the Brazilian wave bundles and they arrived the next day which was a pleasant surprise. The hair quality is excellent — smooth, minimal shedding and the waves are consistent throughout. The only reason for 4 stars is I wish there were more length options. Will order again!",
+    helpful: { yes: 12, no: 1 },
+    verified: true,
+    hasPhoto: true,
+    productPurchased: "Brazilian Body Wave Bundles x3",
+  },
+  {
+    id: "r5",
+    reviewer: "Amara Osei",
+    initials: "AO",
+    rating: 5,
+    date: "Jan 22, 2025",
+    headline: "Perfect gel kit for at-home manicures!",
+    body: "This gel kit has everything you need. The LED lamp cures quickly and the gel colours are vibrant and long-lasting. I've done four sets of nails already and the colours haven't faded once. The rose gold chrome powder is my absolute favourite — creates the most beautiful finish!",
+    helpful: { yes: 9, no: 0 },
+    verified: true,
+    hasPhoto: false,
+    productPurchased: "Pro Gel Nail Kit – Starter Set",
+  },
+  {
+    id: "r6",
+    reviewer: "Blessing Adeyemi",
+    initials: "BA",
+    rating: 5,
+    date: "Feb 14, 2025",
+    headline: "This fragrance oil smells divine — obsessed!",
+    body: "The Oud & Rose fragrance oil is sophisticated and feminine at the same time. It layers beautifully with my regular perfume and lasts all day. The packaging is gorgeous too — came in a beautiful blush box with ribbon. Perfect gift for yourself or a loved one.",
+    helpful: { yes: 7, no: 0 },
+    verified: true,
+    hasPhoto: true,
+    productPurchased: "Oud & Rose Luxury Fragrance Oil",
+  },
+  {
+    id: "r7",
+    reviewer: "Funke Balogun",
+    initials: "FB",
+    rating: 4,
+    date: "Jan 10, 2025",
+    headline: "Lovely extensions, blended seamlessly.",
+    body: "The clip-in extensions match my natural hair colour so well — I didn't even need to blend them. They add so much volume and the clip mechanisms are sturdy. I've worn them multiple times without any slippage. Packaging was also really cute!",
+    helpful: { yes: 15, no: 2 },
+    verified: true,
+    hasPhoto: false,
+    productPurchased: "Clip-In Hair Extensions – Jet Black",
+  },
+  {
+    id: "r8",
+    reviewer: "Uchenna Obiora",
+    initials: "UO",
+    rating: 5,
+    date: "Feb 5, 2025",
+    headline: "My go-to for nail art supplies now!",
+    body: "The nail art stamping plates are incredible quality — so many unique designs and they transfer perfectly every time. The stamper is soft and picks up the design cleanly. I've been creating salon-worthy nail art at home for a fraction of the price. Cannot recommend enough!",
+    helpful: { yes: 11, no: 1 },
+    verified: true,
+    hasPhoto: true,
+    productPurchased: "Nail Art Stamping Plate Collection",
+  },
+  {
+    id: "r9",
+    reviewer: "Ifeoma Chukwu",
+    initials: "IC",
+    rating: 3,
+    date: "Jan 30, 2025",
+    headline: "Good product but shipping took longer than expected.",
+    body: "The hair care oil itself is amazing — my scalp has never felt better and I've noticed less breakage. However my order took 5 days when I was told 2–3. Customer service was responsive and apologetic though. Would order again but for non-urgent purchases.",
+    helpful: { yes: 6, no: 3 },
+    verified: true,
+    hasPhoto: false,
+    productPurchased: "Growth & Repair Scalp Oil",
+  },
+  {
+    id: "r10",
+    reviewer: "Yetunde Olawale",
+    initials: "YO",
+    rating: 5,
+    date: "Feb 10, 2025",
+    headline: "The vanity mirror is perfect for makeup!",
+    body: "This LED vanity mirror is exactly what I needed. The light is bright but not harsh and the magnification side is incredibly helpful for detail work. It folds flat for storage and the USB charging is so convenient. My makeup application has improved dramatically!",
+    helpful: { yes: 20, no: 0 },
+    verified: true,
+    hasPhoto: true,
+    productPurchased: "Hollywood LED Vanity Mirror – Rose Gold",
+  },
+  {
+    id: "r11",
+    reviewer: "Chiamaka Igwe",
+    initials: "CI",
+    rating: 5,
+    date: "Jan 18, 2025",
+    headline: "Wow! These closures are so realistic.",
+    body: "The 5x5 HD lace closure is so realistic I cried when I first put it on. The knots are pre-bleached and the pre-plucked hairline looks completely natural. My stylist was also impressed by the quality. Horizon-Storefront has a customer for life!",
+    helpful: { yes: 28, no: 1 },
+    verified: true,
+    hasPhoto: true,
+    productPurchased: "5x5 HD Lace Closure – Natural Black",
+  },
+  {
+    id: "r12",
+    reviewer: "Rachael Dada",
+    initials: "RD",
+    rating: 4,
+    date: "Feb 18, 2025",
+    headline: "Beautiful jade roller, feels so luxurious.",
+    body: "This jade roller feels so cool and smooth on my face. I use it every morning and my skin looks more sculpted and less puffy. It's become an essential part of my skincare routine. The rose gold handle adds such an elegant touch. Only wish it came with a storage pouch.",
+    helpful: { yes: 8, no: 1 },
+    verified: true,
+    hasPhoto: false,
+    productPurchased: "Jade Facial Roller – Rose Gold",
+  },
+];
+
+export const ratingBreakdown = {
+  5: 81,
+  4: 12,
+  3: 5,
+  2: 1,
+  1: 1,
+};
+
+export const overallRating = 4.8;
+export const totalReviews = 182;

@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+/* ─── CSS Variables ─────────────────────────────────────── */
+:root {
+  --background: #fff8fa;
+  --foreground: #2d1a20;
+
+  /* Horizon colour palette */
+  --blush-rose: #f4b8c1;
+  --petal-white: #fff8fa;
+  --powder-pink: #f0c4ce;
+  --dusty-rose: #c4788a;
+  --deep-rose: #5a2a35;
+  --mid-rose: #8a4a5a;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+}
+
+/* ─── Base styles ───────────────────────────────────────── */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ─── Shimmer keyframe ──────────────────────────────────── */
+@keyframes shimmer {
+  0%   { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+/* ─── Radix Accordion animations ────────────────────────── */
+@keyframes accordion-down {
+  from { height: 0; opacity: 0; }
+  to   { height: var(--radix-accordion-content-height); opacity: 1; }
+}
+
+@keyframes accordion-up {
+  from { height: var(--radix-accordion-content-height); opacity: 1; }
+  to   { height: 0; opacity: 0; }
+}
+
+.data-\[state\=open\]\:animate-accordion-down[data-state="open"] {
+  animation: accordion-down 0.22s ease-out;
+}
+
+.data-\[state\=closed\]\:animate-accordion-up[data-state="closed"] {
+  animation: accordion-up 0.2s ease-in;
+}
+
+/* ─── Embla Carousel slide widths ───────────────────────── */
+/* gap-5 = 20px between slides                              */
+
+/* Mobile: 1.2 slides with right peek */
+.embla-slide {
+  flex: 0 0 calc((100% - 20px) / 1.2);
+  min-width: 0;
+}
+/* Tablet: exactly 2 slides */
+@media (min-width: 768px) {
+  .embla-slide {
+    flex: 0 0 calc((100% - 20px) / 2);
+  }
+}
+/* Desktop: exactly 4 slides */
+@media (min-width: 1024px) {
+  .embla-slide {
+    flex: 0 0 calc((100% - 60px) / 4);
+  }
+}
+
+/* ─── Scrollbar styling ─────────────────────────────────── */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #fdf2f5;
+}
+::-webkit-scrollbar-thumb {
+  background: #e8b0bc;
+  border-radius: 99px;
+}
+

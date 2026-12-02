@@ -1,0 +1,5 @@
+import Link from "next/link";
+
+export default function LoyaltyPage() {
+  return <main className="min-h-[70vh] bg-[#fff8fa]"><section className="mx-auto max-w-4xl px-6 py-16 text-center md:py-24"><p className="text-xs tracking-[.25em] text-[#b56f80]">A LITTLE EXTRA LOVE</p><h1 className="mt-4 text-6xl text-[#542b37] md:text-8xl" style={{ fontFamily: "var(--font-italiana), Georgia, serif" }}>Blossom Member</h1><p className="mx-auto mt-6 max-w-xl text-lg leading-relaxed text-[#876570]">Good things grow when we share them. Our rewards programme is coming soon, with thoughtful treats for every visit and order.</p><div className="mx-auto mt-10 max-w-2xl rounded-3xl border border-[#edcbd2] bg-white/70 p-8"><span className="text-4xl">✿</span><h2 className="mt-3 text-2xl text-[#754654]">Your next little perk is on its way</h2><p className="mt-2 text-[#98757d]">Keep an eye out for member updates and seasonal surprises.</p></div><Link href="/shop/accessories" className="mt-8 inline-flex rounded-full bg-[#a85f72] px-7 py-3 text-white transition hover:bg-[#87495b]">Explore beauty favourites</Link></section></main>;
+}
