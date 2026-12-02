@@ -422,7 +422,7 @@ export default function SearchOverlay() {
             <div className="max-w-2xl mx-auto">
               {/* Search input row */}
               <form onSubmit={handleSubmit} className="flex items-center gap-3 mb-4">
-                <Search size={20} style={{ color: "#c4788a", shrink: 0 }} />
+                <Search size={20} style={{ color: "#c4788a", flexShrink: 0 }} />
                 <input
                   ref={inputRef}
                   type="text"

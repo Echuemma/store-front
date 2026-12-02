@@ -438,7 +438,7 @@ export function InfoPanel({ product }: InfoPanelProps) {
         style={{ backgroundColor: "#fdf5f7", border: "1px solid #f5dde3" }}
       >
         <div className="flex items-start gap-3">
-          <Truck size={15} style={{ color: "#c4788a", marginTop: 2, shrink: 0 }} />
+          <Truck size={15} style={{ color: "#c4788a", marginTop: 2, flexShrink: 0 }} />
           <p style={{ fontFamily: "'Nunito', sans-serif", fontSize: "0.78rem", color: "#5a3a45", lineHeight: 1.5 }}>
             {subtotal >= product.freeDeliveryThreshold
               ? <><strong>Free delivery to Lagos</strong> for this order!</>
