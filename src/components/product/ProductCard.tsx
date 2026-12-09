@@ -255,7 +255,7 @@
 
 import Link from "next/link";
 import Image from "next/image";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Heart, ShoppingBag, Eye, Bell } from "lucide-react";
 import { motion } from "framer-motion";
 import { useStore } from "@/store/useStore";
@@ -311,10 +311,16 @@ export function ProductCard({ product, soldOut = false, className }: ProductCard
   const [hovered,       setHovered]       = useState(false);
   const [quickViewOpen, setQuickViewOpen] = useState(false);
   const [heartPulse,    setHeartPulse]    = useState(false);
+  const [hasMounted, setHasMounted] = useState(false);
+
+  useEffect(() => {
+    setHasMounted(true);
+  }, []);
 
   const addToCart      = useStore((s) => s.addToCart);
   const toggleWishlist = useStore((s) => s.toggleWishlist);
-  const isWishlisted   = useStore((s) => s.isWishlisted)(product.id);
+  const storedIsWishlisted = useStore((s) => s.isWishlisted)(product.id);
+  const isWishlisted = hasMounted && storedIsWishlisted;
 
   const discount = product.originalPrice
     ? Math.round((1 - product.price / product.originalPrice) * 100)

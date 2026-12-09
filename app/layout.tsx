@@ -77,6 +77,7 @@ import type { Metadata } from "next";
 import { Italiana, Cormorant_Garamond, Nunito, Lora } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/layout/Navbar";
+import Footer from "@/components/layout/Footer";
 
 const italiana = Italiana({
   weight: "400",
@@ -122,6 +123,7 @@ export default function RootLayout({
       <body>
         <Navbar />
         <main>{children}</main>
+        <Footer />
       </body>
     </html>
   );

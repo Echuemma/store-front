@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Italiana, Cormorant_Garamond, Nunito, Lora } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/layout/Navbar";
+import Footer from "@/components/layout/Footer";
 import SearchOverlay from "@/components/layout/SearchOverlay";
 import { SearchShortcut } from "@/components/layout/SearchShortcut";
 import { ToastContainer } from "@/components/ui/Toast";
@@ -54,6 +55,7 @@ export default function RootLayout({
         <SearchOverlay />
         <Navbar />
         <main>{children}</main>
+        <Footer />
         <ToastContainer />
       </body>
     </html>
