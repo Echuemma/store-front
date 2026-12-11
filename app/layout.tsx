@@ -78,6 +78,7 @@ import { Italiana, Cormorant_Garamond, Nunito, Lora } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
+import SearchOverlay from "@/components/layout/SearchOverlay";
 
 const italiana = Italiana({
   weight: "400",
@@ -122,6 +123,7 @@ export default function RootLayout({
     <html lang="en" className={`${italiana.variable} ${cormorant.variable} ${nunito.variable} ${lora.variable}`}>
       <body>
         <Navbar />
+        <SearchOverlay />
         <main>{children}</main>
         <Footer />
       </body>

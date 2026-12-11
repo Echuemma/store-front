@@ -103,20 +103,52 @@ function Avatar({ initials }: { initials: string }) {
   );
 }
 
-// ─── Photo placeholder ─────────────────────────────────────────────────────────
-function PhotoPlaceholders() {
+const reviewPhotos: Record<string, string[]> = {
+  r1: [
+    "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=200&q=75&fit=crop",
+    "https://images.unsplash.com/photo-1604654894610-df63bc536371?w=200&q=75&fit=crop",
+  ],
+  r2: [
+    "https://images.unsplash.com/photo-1604654894610-df63bc536371?w=200&q=75&fit=crop",
+    "https://images.unsplash.com/photo-1605980776566-0486c3ac7617?w=200&q=75&fit=crop",
+  ],
+  r4: [
+    "https://images.unsplash.com/photo-1605980776566-0486c3ac7617?w=200&q=75&fit=crop",
+    "https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=200&q=75&fit=crop",
+  ],
+  r6: [
+    "https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=200&q=75&fit=crop",
+    "https://images.unsplash.com/photo-1524250502761-1ac6f2e30d43?w=200&q=75&fit=crop",
+  ],
+  r8: [
+    "https://images.unsplash.com/photo-1524250502761-1ac6f2e30d43?w=200&q=75&fit=crop",
+    "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=200&q=75&fit=crop",
+  ],
+  r10: [
+    "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=200&q=75&fit=crop",
+    "https://images.unsplash.com/photo-1610992015732-2449b76344bc?w=200&q=75&fit=crop",
+  ],
+  r11: [
+    "https://images.unsplash.com/photo-1610992015732-2449b76344bc?w=200&q=75&fit=crop",
+    "https://images.unsplash.com/photo-1605497788044-5a32c7078486?w=200&q=75&fit=crop",
+  ],
+};
+
+function PhotoPlaceholder({ reviewId }: { reviewId: string }) {
+  const photos = reviewPhotos[reviewId];
+  if (!photos) return null;
+
   return (
     <div className="flex gap-2 mt-2">
-      {[1, 2].map((i) => (
-        <div
-          key={i}
-          className="w-16 h-16 rounded-xl overflow-hidden"
-          style={{ backgroundColor: "#f5dde3" }}
-        >
+      {photos.map((photo, index) => (
+        <div key={photo} className="w-16 h-16 rounded-xl overflow-hidden" style={{ backgroundColor: "#f5dde3" }}>
           <img
-            src={`https://images.unsplash.com/photo-${i === 1 ? "1522337360788-8b13dee7a37e" : "1519415510236-6b5e3a32c66f"}?w=100&q=70&fit=crop`}
-            alt="Review photo"
+            src={photo}
+            alt={`Customer review photo ${index + 1}`}
             className="w-full h-full object-cover"
+            onError={(event) => {
+              if (index === 1) event.currentTarget.src = photos[0];
+            }}
           />
         </div>
       ))}
@@ -193,7 +225,7 @@ function ReviewCard({ review }: { review: Review & { helpful: { yes: number; no:
       </p>
 
       {/* Photo thumbnails */}
-      {review.hasPhoto && <PhotoPlaceholders />}
+      {review.hasPhoto && <PhotoPlaceholder reviewId={review.id} />}
 
       {/* Helpful */}
       <div className="flex items-center gap-3 pt-1 border-t" style={{ borderColor: "#f5dde3" }}>

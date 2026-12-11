@@ -287,8 +287,8 @@ export const productDetails: ProductDetail[] = [
     images: [
       "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=800&q=85&fit=crop",
       "https://images.unsplash.com/photo-1605980776566-0486c3ac7617?w=800&q=85&fit=crop",
-      "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=800&q=85&fit=crop&crop=right",
-      "https://images.unsplash.com/photo-1605980776566-0486c3ac7617?w=800&q=85&fit=crop&crop=top",
+      "https://images.unsplash.com/photo-1524250502761-1ac6f2e30d43?w=800&q=85&fit=crop",
+      "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800&q=85&fit=crop",
     ],
     rating: 4.9, reviewCount: 312, isBestseller: true,
     stockCount: 8, inStock: true, tags: ["wig", "hd-lace", "straight"], variant: "Full Lace",
@@ -328,9 +328,9 @@ export const productDetails: ProductDetail[] = [
     image: "https://images.unsplash.com/photo-1604654894610-df63bc536371?w=800&q=85&fit=crop",
     images: [
       "https://images.unsplash.com/photo-1604654894610-df63bc536371?w=800&q=85&fit=crop",
-      "https://images.unsplash.com/photo-1604654894610-df63bc536371?w=800&q=85&fit=crop&crop=top",
-      "https://images.unsplash.com/photo-1604654894610-df63bc536371?w=800&q=85&fit=crop&crop=right",
-      "https://images.unsplash.com/photo-1604654894610-df63bc536371?w=800&q=85&fit=crop&crop=bottom",
+      "https://images.unsplash.com/photo-1610992015732-2449b76344bc?w=800&q=85&fit=crop",
+      "https://images.unsplash.com/photo-1524250502761-1ac6f2e30d43?w=800&q=85&fit=crop",
+      "https://images.unsplash.com/photo-1526413425671-5eab36f66be9?w=800&q=85&fit=crop",
     ],
     rating: 4.8, reviewCount: 198, isBestseller: true,
     stockCount: 3, inStock: true, tags: ["press-on", "nail-art", "floral"], variant: "Short Almond",
@@ -371,9 +371,9 @@ export const productDetails: ProductDetail[] = [
     image: "https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=800&q=85&fit=crop",
     images: [
       "https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=800&q=85&fit=crop",
-      "https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=800&q=85&fit=crop&crop=top",
-      "https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=800&q=85&fit=crop&crop=right",
-      "https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=800&q=85&fit=crop&crop=left",
+      "https://images.unsplash.com/photo-1605497788044-5a32c7078486?w=800&q=85&fit=crop",
+      "https://images.unsplash.com/photo-1595475038784-bbe439ff41e6?w=800&q=85&fit=crop",
+      "https://images.unsplash.com/photo-1515377905703-c4788e51af15?w=800&q=85&fit=crop",
     ],
     rating: 4.9, reviewCount: 245, isBestseller: true,
     stockCount: 24, inStock: true, tags: ["silk", "satin", "sleep"], variant: "King · Blush Pink",
@@ -415,27 +415,39 @@ export const products: Product[] = [
     tags: p.tags, variant: p.variant,
   })),
   // Extra products (grid/carousel only — page auto-synthesises detail)
-  { id:"bs-4", slug:"peruvian-body-wave-bundles", name:"Peruvian Body Wave Bundles", price:62000, originalPrice:75000, category:"hair" as const, image:"https://images.unsplash.com/photo-1605980776566-0486c3ac7617?w=600&q=80&fit=crop", rating:4.7, reviewCount:156, isBestseller:true, tags:["bundles","body-wave"], variant:"3 Bundles · 18 inch" },
-  { id:"bs-5", slug:"gel-nail-starter-kit", name:"Gel Nail Starter Kit", price:28500, category:"nails" as const, image:"https://images.unsplash.com/photo-1604654894610-df63bc536371?w=600&q=80&fit=crop&crop=right", rating:4.6, reviewCount:89, isBestseller:true, tags:["gel","kit"], variant:"Complete Set · 32pcs" },
-  { id:"bs-6", slug:"jade-gua-sha-set", name:"Jade Gua Sha & Roller Set", price:9500, category:"accessories" as const, image:"https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=600&q=80&fit=crop&crop=right", rating:4.8, reviewCount:174, isBestseller:true, tags:["skincare","gua-sha"], variant:"2-Piece Set" },
-  { id:"new-1", slug:"burgundy-lace-front-wig", name:"Burgundy Lace Front Wig", price:72000, category:"hair" as const, image:"https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=600&q=80&fit=crop&crop=right", rating:4.7, reviewCount:12, isNew:true, tags:["wig","coloured"], variant:"20 inch · 13x4 Lace" },
-  { id:"new-2", slug:"midnight-gel-nail-kit", name:"Midnight Dreams Gel Kit", price:22000, category:"nails" as const, image:"https://images.unsplash.com/photo-1604654894610-df63bc536371?w=600&q=80&fit=crop&crop=top", rating:4.5, reviewCount:8, isNew:true, tags:["gel","dark"], variant:"Dark Edition · 28pcs" },
-  { id:"new-3", slug:"rose-quartz-face-roller", name:"Rose Quartz Face Roller", price:7800, category:"accessories" as const, image:"https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=600&q=80&fit=crop&crop=left", rating:4.9, reviewCount:5, isNew:true, tags:["skincare","roller"], variant:"Double Head" },
-  { id:"new-4", slug:"deep-wave-closure-wig", name:"Deep Wave 5x5 Closure Wig", price:94000, category:"hair" as const, image:"https://images.unsplash.com/photo-1605980776566-0486c3ac7617?w=600&q=80&fit=crop&crop=right", rating:4.8, reviewCount:19, isNew:true, tags:["wig","closure"], variant:"22 inch · 5x5 Closure" },
-  { id:"new-5", slug:"sakura-press-on-nails", name:"Sakura French Tip Press-Ons", price:9800, category:"nails" as const, image:"https://images.unsplash.com/photo-1604654894610-df63bc536371?w=600&q=80&fit=crop&crop=bottom", rating:4.6, reviewCount:14, isNew:true, tags:["press-on","french"], variant:"24pcs · Medium Coffin" },
-  { id:"new-6", slug:"silk-bonnet-set", name:"Luxury Silk Bonnet Set", price:14500, category:"accessories" as const, image:"https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=600&q=80&fit=crop&crop=top", rating:4.7, reviewCount:22, isNew:true, tags:["silk","bonnet"], variant:"3-Pack · Mixed Sizes" },
-  { id:"new-7", slug:"brow-lamination-kit", name:"Brow Lamination DIY Kit", price:11200, category:"accessories" as const, image:"https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=600&q=80&fit=crop", rating:4.4, reviewCount:7, isNew:true, tags:["brows","lamination"], variant:"Complete Kit" },
-  { id:"new-8", slug:"highlight-wig-ombre", name:"Honey Blonde Ombré Wig", price:89000, category:"hair" as const, image:"https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=600&q=80&fit=crop&crop=bottom", rating:4.9, reviewCount:31, isNew:true, tags:["wig","ombre"], variant:"26 inch · HD Lace" },
+  { id:"bs-4", slug:"peruvian-body-wave-bundles", name:"Peruvian Body Wave Bundles", price:62000, originalPrice:75000, category:"hair" as const, image:"https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=600&q=80&fit=crop", rating:4.7, reviewCount:156, isBestseller:true, tags:["bundles","body-wave"], variant:"3 Bundles · 18 inch" },
+  { id:"bs-5", slug:"gel-nail-starter-kit", name:"Gel Nail Starter Kit", price:28500, category:"nails" as const, image:"https://images.unsplash.com/photo-1610992015732-2449b76344bc?w=600&q=80&fit=crop", rating:4.6, reviewCount:89, isBestseller:true, tags:["gel","kit"], variant:"Complete Set · 32pcs" },
+  { id:"bs-6", slug:"jade-gua-sha-set", name:"Jade Gua Sha & Roller Set", price:9500, category:"accessories" as const, image:"https://images.unsplash.com/photo-1605497788044-5a32c7078486?w=600&q=80&fit=crop", rating:4.8, reviewCount:174, isBestseller:true, tags:["skincare","gua-sha"], variant:"2-Piece Set" },
+  { id:"new-1", slug:"burgundy-lace-front-wig", name:"Burgundy Lace Front Wig", price:72000, category:"hair" as const, image:"https://images.unsplash.com/photo-1524250502761-1ac6f2e30d43?w=600&q=80&fit=crop", rating:4.7, reviewCount:12, isNew:true, tags:["wig","coloured"], variant:"20 inch · 13x4 Lace" },
+  { id:"new-2", slug:"midnight-gel-nail-kit", name:"Midnight Dreams Gel Kit", price:22000, category:"nails" as const, image:"https://images.unsplash.com/photo-1604654894610-df63bc536371?w=600&q=80&fit=crop", rating:4.5, reviewCount:8, isNew:true, tags:["gel","dark"], variant:"Dark Edition · 28pcs" },
+  { id:"new-3", slug:"rose-quartz-face-roller", name:"Rose Quartz Face Roller", price:7800, category:"accessories" as const, image:"https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=600&q=80&fit=crop", rating:4.9, reviewCount:5, isNew:true, tags:["skincare","roller"], variant:"Double Head" },
+  { id:"new-4", slug:"deep-wave-closure-wig", name:"Deep Wave 5x5 Closure Wig", price:94000, category:"hair" as const, image:"https://images.unsplash.com/photo-1605980776566-0486c3ac7617?w=600&q=80&fit=crop", rating:4.8, reviewCount:19, isNew:true, tags:["wig","closure"], variant:"22 inch · 5x5 Closure" },
+  { id:"new-5", slug:"sakura-press-on-nails", name:"Sakura French Tip Press-Ons", price:9800, category:"nails" as const, image:"https://images.unsplash.com/photo-1610992015732-2449b76344bc?w=600&q=80&fit=crop", rating:4.6, reviewCount:14, isNew:true, tags:["press-on","french"], variant:"24pcs · Medium Coffin" },
+  { id:"new-6", slug:"silk-bonnet-set", name:"Luxury Silk Bonnet Set", price:14500, category:"accessories" as const, image:"https://images.unsplash.com/photo-1605497788044-5a32c7078486?w=600&q=80&fit=crop", rating:4.7, reviewCount:22, isNew:true, tags:["silk","bonnet"], variant:"3-Pack · Mixed Sizes" },
+  { id:"new-7", slug:"brow-lamination-kit", name:"Brow Lamination DIY Kit", price:11200, category:"accessories" as const, 
+    image:"https://images.unsplash.com/photo-1610992015732-2449b76344bc?w=600&q=80&fit=crop",
+    // image:"https://images.unsplash.com/photo-1526413425671-5eab36f66be9?w=600&q=80&fit=crop", 
+    rating:4.4, reviewCount:7, isNew:true, tags:["brows","lamination"], variant:"Complete Kit" },
+  { id:"new-8", slug:"highlight-wig-ombre", name:"Honey Blonde Ombré Wig", price:89000, category:"hair" as const, image:"https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=600&q=80&fit=crop", rating:4.9, reviewCount:31, isNew:true, tags:["wig","ombre"], variant:"26 inch · HD Lace" },
 ];
 
 // ─── Lookup helpers ────────────────────────────────────────
 
 /** Build a full ProductDetail from any flat Product (for pages without rich copy) */
 function synthesiseDetail(p: Product): ProductDetail {
+  const productIndex = products.findIndex((product) => product.id === p.id);
+  const otherProductImages = [
+    ...products.slice(productIndex + 1),
+    ...products.slice(0, productIndex),
+  ]
+    .filter((product) => product.image !== p.image)
+    .slice(0, 3)
+    .map((product) => product.image);
+
   return {
     ...p,
     description: `${p.name} — a curated beauty essential from Horizon Storefront. Crafted with quality materials and designed to elevate your everyday routine.`,
-    images: [p.image, p.image, p.image, p.image],
+    images: [p.image, ...otherProductImages],
     stockCount: 15,
     inStock: true,
     details: [

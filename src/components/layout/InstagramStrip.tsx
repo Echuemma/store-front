@@ -29,12 +29,12 @@ const igImages = [
   },
   {
     id: 5,
-    src: "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=400&h=400&q=80&fit=crop&crop=right",
+    src: "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=400&h=400&q=80&fit=crop",
     alt: "Beauty look",
   },
   {
     id: 6,
-    src: "https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=400&h=400&q=80&fit=crop&crop=top",
+    src: "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=400&h=400&q=80&fit=crop",
     alt: "Skincare flatlay",
   },
 ];
